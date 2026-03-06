@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard – EduraAI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            purpleDark: '#6d28d9',
+            purpleMid: '#8b5cf6',
+            purpleLight: '#c4b5fd'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/70 backdrop-blur shadow">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-center md:justify-start">
+      <div class="flex items-center gap-2">
+        <!-- <img src="/assets/logo3.png" class="w-8 h-8" alt="EduraAI Logo"/> -->
+        <a href="/home.html">
+                  <h1 class="text-2xl font-bold text-purpleDark">Student-Dashboard</h1>
+
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="flex min-h-screen">
+
+    <!-- SIDEBAR -->
+    <aside class="w-64 bg-gradient-to-b from-purpleDark to-purpleMid text-white p-6 hidden md:block overflow-y-auto">
+      <h2 class="text-2xl font-bold mb-10 text-center">EduraAI</h2>
+      <nav class="space-y-3 text-sm">
+        <a href="#" class="flex items-center gap-3 px-4 py-2 rounded-lg bg-white/15 hover:bg-white/25 transition">🏠 Dashboard</a>
+        <a href="#" class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-white/20 transition">🤖 AI Study Assistant</a>
+        <a href="#" class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-white/20 transition">📄 Smart Notes</a>
+        <a href="#" class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-white/20 transition">✍️ Assignments</a>
+        <a href="#" class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-white/20 transition">📊 Progress</a>
+        <a href="#" class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-white/20 transition">⚙️ Settings</a>
+        <div class="border-t border-white/30 my-6"></div>
+        <a href="/home.html" class="flex items-center gap-3 px-4 py-2 rounded-lg bg-white/10 hover:bg-red-500/80 transition">🚪 Log Out</a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 overflow-y-auto p-6">
+
+      <!-- HEADER -->
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-10">
+        <h1 class="text-2xl sm:text-3xl font-bold text-purpleDark">Welcome Back, Srinivas 👋</h1>
+        <div class="flex items-center gap-4">
+          <span class="text-sm font-medium">Pro Plan</span>
+          <img src="/assets/rev1" class="w-10 h-10 rounded-full ring-2 ring-purpleMid" alt="Student"/>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <section class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h3 class="text-sm text-gray-500">Study Sessions</h3>
+          <p class="text-3xl font-bold text-purpleDark mt-2">42</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h3 class="text-sm text-gray-500">AI Questions</h3>
+          <p class="text-3xl font-bold text-purpleDark mt-2">1,280</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h3 class="text-sm text-gray-500">Notes Created</h3>
+          <p class="text-3xl font-bold text-purpleDark mt-2">86</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h3 class="text-sm text-gray-500">Streak</h3>
+          <p class="text-3xl font-bold text-purpleDark mt-2">🔥 7 Days</p>
+        </div>
+      </section>
+<!-- QUICK ACTIONS -->
+<section class="mb-12 px-4 sm:px-6 lg:px-8">
+  <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center lg:text-left">Quick Actions</h2>
+  
+  <div class="flex flex-wrap -mx-3 gap-6 justify-center">
+    
+    <div class="bg-white p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-2xl hover:ring-2 hover:ring-purpleMid transition-transform duration-300 ease-in-out flex-1 min-w-[250px] max-w-[320px] flex flex-col">
+      <div class="text-4xl mb-4 text-center">🤖</div>
+      <h4 class="font-semibold text-lg mb-2 text-center">Ask AI</h4>
+      <p class="text-sm text-gray-600 text-center flex-grow">Clear doubts instantly with AI explanations.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-2xl hover:ring-2 hover:ring-purpleMid transition-transform duration-300 ease-in-out flex-1 min-w-[250px] max-w-[320px] flex flex-col">
+      <div class="text-4xl mb-4 text-center">📄</div>
+      <h4 class="font-semibold text-lg mb-2 text-center">Generate Notes</h4>
+      <p class="text-sm text-gray-600 text-center flex-grow">Convert chapters & PDFs into smart notes.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-2xl hover:ring-2 hover:ring-purpleMid transition-transform duration-300 ease-in-out flex-1 min-w-[250px] max-w-[320px] flex flex-col">
+      <div class="text-4xl mb-4 text-center">💡</div>
+      <h4 class="font-semibold text-lg mb-2 text-center">Assignment Help</h4>
+      <p class="text-sm text-gray-600 text-center flex-grow">Create structured and plagiarism-safe answers.</p>
+    </div>
+
+  </div>
+</section>
+
+      <!-- PROGRESS -->
+      <section class="mb-12">
+        <h2 class="text-2xl font-bold mb-4">Learning Progress</h2>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <div class="w-full bg-gray-200 rounded-full h-4">
+            <div class="bg-gradient-to-r from-purpleMid to-purpleDark h-4 rounded-full w-[70%]"></div>
+          </div>
+          <p class="mt-2 text-sm text-gray-600">70% of your weekly goal completed</p>
+        </div>
+      </section>
+
+      <!-- RECENT ACTIVITY -->
+      <section>
+        <h2 class="text-2xl font-bold mb-4">Recent Activity</h2>
+        <div class="bg-white rounded-2xl shadow divide-y">
+          <p class="p-4 hover:bg-purple-50 transition">🤖 Asked AI about Data Structures</p>
+          <p class="p-4 hover:bg-purple-50 transition">📄 Generated Physics Notes</p>
+          <p class="p-4 hover:bg-purple-50 transition">✍️ Completed OS Assignment</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>

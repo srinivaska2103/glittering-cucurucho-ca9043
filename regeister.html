@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/assets/logo3.png">
+  <link rel="apple-touch-icon" href="/assets/logo3.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <title>EduraAI –  Sign Up</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            purpleDark: '#6d28d9',
+            purpleMid: '#8b5cf6',
+            purpleLight: '#c4b5fd'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-purple-50 to-white font-sans">
+  
+
+
+
+ <!-- LOGIN SECTION -->
+<section class="min-h-screen flex items-center justify-center bg-gradient-to-b from-purple-50 to-white px-4 sm:px-6 lg:px-8 py-12">
+  <!-- LOGIN CARD -->
+  <div class="w-full max-w-md bg-white rounded-3xl shadow-lg p-8 sm:p-10 hover:shadow-2xl transition-all duration-300">
+    <!-- HERO  -->
+<section class="max-w-7xl mx-auto px-6 py-24 text-center"> <a href="/home.html">
+      <h2 class="text-2xl md:text-5xl font-extrabold bg-gradient-to-r from-purpleDark to-purpleMid bg-clip-text text-transparent">Welcome to EduraAI</h2>
+
+</a>
+  <!-- <p class="mt-4 text-lg text-gray-700 max-w-xl mx-auto">Login or create your account to start learning smarter with AI-powered tools and resources.</p> -->
+</section>
+   
+    <h3 class="text-2xl sm:text-3xl font-bold text-center text-purpleDark mb-6">Signup</h3>
+
+  
+    <form class="space-y-4">
+    
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+        <input type="email" placeholder="you@example.com"
+               class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-purpleMid focus:outline-none shadow-sm" />
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+        <input type="password" placeholder="********"
+               class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-purpleMid focus:outline-none shadow-sm" />
+      </div>
+
+      <div class="text-left">
+        <a href="/home.html" class="text-purpleMid text-sm font-medium hover:underline">Forgot Password?</a>
+      </div> 
+      
+
+      <button type="submit" 
+              class="w-full bg-gradient-to-r from-purpleDark to-purpleMid text-white py-3 rounded-full font-semibold hover:scale-105 hover:shadow-lg transition-all duration-300">
+        signup
+      </button>
+
+      <div class="flex flex-col gap-3 mt-4">
+        <button type="button" 
+                class="w-full flex items-center justify-center gap-2 py-2 rounded-xl border border-gray-300 hover:bg-gray-100 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" class="w-5 h-5" alt="Google"/>
+          Continue with Google
+        </button>
+        <button type="button" 
+                class="w-full flex items-center justify-center gap-2 py-2 rounded-xl border border-gray-300 hover:bg-gray-100 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" class="w-5 h-5" alt="Facebook"/>
+          Continue with Facebook
+        </button>
+        <button type="button" 
+                class="w-full flex items-center justify-center gap-2 py-2 rounded-xl border border-gray-300 hover:bg-gray-100 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub"/>
+          Continue with GitHub
+        </button>
+      </div>
+       <p class="text-center text-sm text-gray-500 mt-4">
+        Already have an account? 
+        <a href="/login.html" class="text-purpleMid font-medium hover:underline">Log In</a>
+      </p>
+    
+
+      
+
+    </form>
+  </div>
+</section>
+
+
+<!-- CTA  -->
+<!-- <section class="bg-gradient-to-r from-purpleDark to-purpleMid text-white py-20 text-center">
+  <h2 class="text-3xl font-bold">Ready to Transform Your Learning?</h2>
+  <p class="mt-4">Sign up and access all AI-powered study tools instantly.</p>
+  <div class="mt-8 flex justify-center gap-4 flex-wrap">
+    <a href="/regeister.html" class="bg-white text-purpleDark px-8 py-3 rounded-full font-semibold hover:scale-105 transition">Get Started Free</a>
+    <a href="/login.html" class="border border-white px-8 py-3 rounded-full hover:bg-white hover:text-purpleDark transition">Login</a>
+  </div>
+</section> -->
+
+<script>
+  // Mobile Menu toggle
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+  }
+</script>
+</body>
+</html>

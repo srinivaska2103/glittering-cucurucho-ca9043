@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/assets/logo3.png">
+  <link rel="apple-touch-icon" href="/assets/logo3.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <title>AI Tools - EduraAI  </title>
+
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            purpleDark: '#6d28d9',
+            purpleMid: '#8b5cf6',
+            purpleLight: '#c4b5fd'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-purple-50 to-white text-gray-800">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-white/70 backdrop-blur shadow">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
+    <div class="flex items-center gap-2">
+      <img src="/assets/logo3.png" class="w-8 h-8 bg-transparent" alt="EduraAI Logo" />
+      <h1 class="text-2xl font-bold text-purpleDark">EduraAI</h1>
+    </div>
+
+    <nav class="hidden lg:flex items-center gap-6 font-medium">
+      
+        <div class="relative group">
+      <button class="flex items-center gap-1 font-medium hover:text-purpleMid transition">
+    Home
+     <svg class="w-4 h-4 mt-0.5 group-hover:rotate-180 transition" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+    </svg>
+  </button>
+
+  <!-- Dropdown -->
+    <div class="absolute left-0 mt-3 w-56 bg-white rounded-2xl shadow-xl border border-purple-100
+              opacity-0 invisible group-hover:opacity-100 group-hover:visible
+              translate-y-2 group-hover:translate-y-0
+              transition-all duration-300 z-50">
+
+      <a href="/home.html"
+       class="flex items-center gap-3 px-5 py-3 text-sm hover:bg-purple-50 hover:text-purpleMid rounded-t-2xl transition">
+      Home 1
+    </a>
+
+    <a href="/home2.html"
+       class="flex items-center gap-3 px-5 py-3 text-sm hover:bg-purple-50 hover:text-purpleMid rounded-b-2xl transition">
+    Home 2
+    </a>
+  </div>
+</div>
+      <a href="/about.html" class="relative inline-block font-medium text-gray-800
+         hover:text-purpleMid transition
+         after:content-['']
+         after:absolute after:left-0 after:-bottom-2
+         after:h-[3px] after:w-0
+         after:bg-gradient-to-r after:from-purpleMid after:to-purpleLight
+         after:rounded-full
+         after:transition-all after:duration-300
+         hover:after:w-full">About 
+ </a>
+      <a href="/AItools.html" class="relative inline-block font-medium text-gray-800
+         hover:text-purpleMid transition
+         after:content-['']
+         after:absolute after:left-0 after:-bottom-2
+         after:h-[3px] after:w-0
+         after:bg-gradient-to-r after:from-purpleMid after:to-purpleLight
+         after:rounded-full
+         after:transition-all after:duration-300
+         hover:after:w-full">AI Tools</a>
+      <a href="/pricing.html" class="relative inline-block font-medium text-gray-800
+         hover:text-purpleMid transition
+         after:content-['']
+         after:absolute after:left-0 after:-bottom-2
+         after:h-[3px] after:w-0
+         after:bg-gradient-to-r after:from-purpleMid after:to-purpleLight
+         after:rounded-full
+         after:transition-all after:duration-300
+         hover:after:w-full">Pricing</a>
+      <a href="/faq.html" class="relative inline-block font-medium text-gray-800
+         hover:text-purpleMid transition
+         after:content-['']
+         after:absolute after:left-0 after:-bottom-2
+         after:h-[3px] after:w-0
+         after:bg-gradient-to-r after:from-purpleMid after:to-purpleLight
+         after:rounded-full
+         after:transition-all after:duration-300
+         hover:after:w-full">FAQ</a>
+      <a href="/contact.html" class="relative inline-block font-medium text-gray-800
+         hover:text-purpleMid transition
+         after:content-['']
+         after:absolute after:left-0 after:-bottom-2
+         after:h-[3px] after:w-0
+         after:bg-gradient-to-r after:from-purpleMid after:to-purpleLight
+         after:rounded-full
+         after:transition-all after:duration-300
+         hover:after:w-full">Contact</a>
+      <div class="relative group">
+      <button class="flex items-center gap-1 font-medium hover:text-purpleMid transition">
+    Dashboard
+     <svg class="w-4 h-4 mt-0.5 group-hover:rotate-180 transition" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+    </svg>
+  </button>
+
+  <!-- Dropdown -->
+    <div class="absolute left-0 mt-3 w-56 bg-white rounded-2xl shadow-xl border border-purple-100
+              opacity-0 invisible group-hover:opacity-100 group-hover:visible
+              translate-y-2 group-hover:translate-y-0
+              transition-all duration-300 z-50">
+
+      <a href="/studentdashboard.html"
+       class="flex items-center gap-3 px-5 py-3 text-sm hover:bg-purple-50 hover:text-purpleMid rounded-t-2xl transition">
+      🎓 Student Dashboard
+    </a>
+
+    <a href="/admin-dashboard.html"
+       class="flex items-center gap-3 px-5 py-3 text-sm hover:bg-purple-50 hover:text-purpleMid rounded-b-2xl transition">
+      🛠 Admin Dashboard
+    </a>
+  </div>
+</div>
+        <a href="/login.html" class="bg-gradient-to-r from-purpleDark to-purpleMid text-white px-5 py-2 rounded-full shadow hover:scale-105 transition">Login</a> 
+  <!-- <a href="/regeister.html" class="bg-gradient-to-r from-purpleDark to-purpleMid text-white px-5 py-2 rounded-full shadow hover:scale-105 transition">Sign Up</a> -->
+   <!-- <button class="hidden md:block bg-gradient-to-r from-purpleDark to-purpleMid text-white px-5 py-2 rounded-full shadow hover:scale-105 transition">Get Started</button> -->
+</nav>
+    </nav>
+
+   
+    
+
+   <!-- Mobile Menu Button -->
+<button onclick="toggleMenu()" class="lg:hidden text-purpleDark text-2xl">
+  ☰
+</button>
+</div>
+
+<!-- Mobile / Tablet Menu -->
+<div id="mobileMenu"
+  class="hidden lg:hidden bg-white px-6 pb-6 space-y-4 shadow-md">
+
+  <!-- HOME DROPDOWN -->
+  <div class="border-b border-purple-100 pb-3">
+    <button onclick="toggleHomeMobile()"
+      class="w-full flex items-center justify-between font-semibold text-left text-purpleDark">
+      Home
+      <span id="homeIcon" class="transition-transform duration-300">⌄</span>
+    </button>
+
+    <div id="homeDropdown"
+      class="hidden mt-3 space-y-2 pl-3">
+
+      <a href="/home.html"
+        class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">
+        Home 1
+      </a>
+
+      <a href="/home2.html"
+        class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">
+        Home 2
+      </a>
+    </div>
+  </div>
+
+  <!-- LINKS -->
+  <a href="/about.html" class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">About</a>
+  <a href="/AItools.html" class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">AI Tools</a>
+  <a href="/pricing.html" class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">Pricing</a>
+  <a href="/faq.html" class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">FAQ</a>
+  <a href="/contact.html" class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">Contact</a>
+
+  <!-- DASHBOARD -->
+  <div class="pt-4 border-t border-purple-100">
+    <p class="text-sm font-semibold text-purpleDark mb-2">Dashboard</p>
+
+    <a href="/studentdashboard.html"
+      class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">
+      🎓 Student Dashboard
+    </a>
+
+    <a href="/admin-dashboard.html"
+      class="block px-4 py-2 rounded-xl hover:bg-purple-50 transition">
+      🛠 Admin Dashboard
+    </a>
+  </div>
+
+  <!-- AUTH -->
+  <a href="/login.html"
+    class="block w-full text-center border border-purpleMid text-purpleDark py-2 rounded-full hover:bg-purple-50 transition">
+    Login
+  </a>
+
+  
+</div>
+</header>
+
+
+
+<!-- HERO  -->
+<section class="max-w-7xl mx-auto px-6 py-24 text-center">
+  <h2 class="text-4xl md:text-6xl font-extrabold bg-gradient-to-r from-purpleDark to-purpleMid bg-clip-text text-transparent"  data-aos="fade-up">Empower Your Learning with AI Tools</h2>
+  <p class="mt-6 max-w-3xl mx-auto text-lg"  data-aos="fade-up" data-aos-delay="150">EduraAI equips students with AI-powered tools that simplify studying, boost productivity, and make learning personalized and effective.</p>
+  <div class="mt-10 flex justify-center gap-4 flex-wrap" data-aos="fade-up" data-aos-delay="300">
+    <a href="/regeister.html"><button class="bg-gradient-to-r from-purpleDark to-purpleMid text-white px-8 py-3 rounded-full shadow-lg hover:scale-105 transition">Get Started Free</button></a>
+    <a href="/AItools.html"><button class="border-2 border-purpleMid text-purpleDark px-8 py-3 rounded-full hover:bg-purple-50 transition">Explore Tools</button></a>
+     </div>
+</section>
+
+<!-- AI TOOLS CARDS -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+  <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">Our AI Tools</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300"   data-aos="fade-up" data-aos-delay="100">
+      <div class="text-4xl mb-4">🤖</div>
+      <a href="/coming-soon.html"><h3 class="font-semibold text-lg">AI Study Assistant</h3></a>
+      
+      <p class="mt-2 text-sm">Get AI-powered explanations instantly. Step-by-step solutions and personalized suggestions for faster learning.</p>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300"   data-aos="fade-up" data-aos-delay="200">
+      <div class="text-4xl mb-4">✍️</div>
+      <a href="/coming-soon.html"><h3 class="font-semibold text-lg">Assignment Helper</h3></a>
+      
+      <p class="mt-2 text-sm">Generate structured, plagiarism-safe answers for essays, research, and coding assignments with references automatically.</p>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300"   data-aos="fade-up" data-aos-delay="300">
+      <div class="text-4xl mb-4">📄</div>
+      <a href="/coming-soon.html"> <h3 class="font-semibold text-lg">Smart Notes</h3></a>
+     
+      <p class="mt-2 text-sm">Summarize PDFs, textbooks, and lectures into concise notes so you can focus on understanding, not copying.</p>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300"   data-aos="fade-up" data-aos-delay="400">
+      <div class="text-4xl mb-4">📊</div>
+      <a href="/coming-soon.html"> <h3 class="font-semibold text-lg">Analytics Dashboard</h3></a>
+     
+      <p class="mt-2 text-sm">Track your progress with real-time insights, identify weak areas, and improve your learning efficiently.</p>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300"   data-aos="fade-up" data-aos-delay="500">
+      <div class="text-4xl mb-4">💡</div>
+      <a href="/coming-soon.html">  <h3 class="font-semibold text-lg">Idea Generator</h3></a>
+    
+      <p class="mt-2 text-sm">Brainstorm essay topics, project ideas, and study plans with AI-guided prompts.</p>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300"   data-aos="fade-up" data-aos-delay="600">
+      <div class="text-4xl mb-4">📝</div>
+      <a href="/coming-soon.html"> <h3 class="font-semibold text-lg">Flashcards & Quizzes</h3></a>
+     
+      <p class="mt-2 text-sm">Memorize faster with AI-generated flashcards and quizzes, and track your weak areas for focused revision.</p>
+    </div>
+
+  </div>
+</section>
+<section class="bg-purple-50 py-20" data-aos="fade-up">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">Built on Trust. Powered by Intelligence.</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+    <div class="bg-white p-8 rounded-3xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300 text-center" >
+      <img src="/assets/rev1" alt="Student" class="w-20 h-20 mx-auto rounded-full ring-4 ring-purpleLight object-cover mb-4" />
+      <p class="text-sm italic">“EduraAI helped me understand difficult concepts easily and saved me hours every week.”</p>
+      <h4 class="mt-4 font-semibold">Engineering Student</h4>
+      <div class="text-purpleMid mt-2">★★★★★</div>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300 text-center">
+      <img src="/assets/rev2" alt="College Student" class="w-20 h-20 mx-auto rounded-full ring-4 ring-purpleLight object-cover mb-4" />
+      <p class="text-sm italic">“The AI notes and summaries are a game changer for exam preparation.”</p>
+      <h4 class="mt-4 font-semibold">College Student</h4>
+      <div class="text-purpleMid mt-2">★★★★★</div>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:-translate-y-2 hover:ring-2 hover:ring-purpleMid transition-all duration-300 text-center">
+      <img src="/assets/rev3" alt="Educator" class="w-20 h-20 mx-auto rounded-full ring-4 ring-purpleLight object-cover mb-4" />
+      <p class="text-sm italic">“Perfect platform for students who want smart learning, not hard learning.”</p>
+      <h4 class="mt-4 font-semibold">Educator</h4>
+      <div class="text-purpleMid mt-2">★★★★★</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA  -->
+<section class="bg-gradient-to-r from-purpleDark to-purpleMid text-white py-20 text-center">
+  <h2 class="text-3xl font-bold" data-aos="fade-up">Start Using EduraAI Tools Today 🚀</h2>
+  <p class="mt-4" data-aos="fade-up">Join EduRAAI and experience the future of AI-powered learning.</p>
+  <div class="mt-8 flex justify-center gap-4 flex-wrap" data-aos="fade-up">
+    <a href="/login.html">
+          <button class="bg-white text-purpleDark px-8 py-3 rounded-full font-semibold hover:scale-105 transition">Try AI Tools Free</button>
+    </a>
+    <a href="/regeister.html">
+          <button class="border border-white px-8 py-3 rounded-full hover:bg-white hover:text-purpleDark transition">Join Now</button>
+
+    </a>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-300 py-16">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+
+    <!-- Brand -->
+    <div>
+      <h3 class="text-white font-bold text-xl">EduraAI</h3>
+      <p class="mt-3 text-sm text-gray-400">AI-powered education platform for smarter learning.</p>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4 mt-6">
+
+  <!-- X (Twitter) -->
+  <a href="#"
+    aria-label="X"
+    class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 text-white
+           hover:bg-purpleMid hover:shadow-[0_0_15px_#8b5cf6] transition">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="#"
+    aria-label="Instagram"
+    class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 text-white
+           hover:bg-purpleMid hover:shadow-[0_0_15px_#8b5cf6] transition">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <!-- Facebook -->
+  <a href="#"
+    aria-label="Facebook"
+    class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 text-white
+           hover:bg-purpleMid hover:shadow-[0_0_15px_#8b5cf6] transition">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <!-- YouTube -->
+  <a href="#"
+    aria-label="YouTube"
+    class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 text-white
+           hover:bg-purpleMid hover:shadow-[0_0_15px_#8b5cf6] transition">
+    <i class="fa-brands fa-youtube"></i>
+  </a>
+
+</div>
+    </div>
+
+    <!-- Quick Links -->
+     <div>
+      <h4 class="font-semibold mb-4 text-white">Quick Links</h4>
+      <ul class="space-y-3 text-sm">
+        <li><a href="/home.html" class="relative group">Home<span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-gradient-to-r from-purpleMid to-purpleLight group-hover:w-full transition-all"></span></a></li>
+        <li><a href="about.html" class="relative group">About<span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-gradient-to-r from-purpleMid to-purpleLight group-hover:w-full transition-all"></span></a></li>
+        <li><a href="/AItools.html" class="relative group">AI Tools<span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-gradient-to-r from-purpleMid to-purpleLight group-hover:w-full transition-all"></span></a></li>
+        <li><a href="/pricing.html" class="relative group">Pricing<span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-gradient-to-r from-purpleMid to-purpleLight group-hover:w-full transition-all"></span></a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h4 class="font-semibold mb-4 text-white">Contact</h4>
+      <p class="text-sm hover:text-purpleMid transition cursor-pointer">support@eduraai.com</p>
+      <p class="text-sm mt-2 text-gray-400">India</p>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <h4 class="font-semibold mb-4 text-white">Newsletter</h4>
+      <p class="text-sm text-gray-400 mb-4">Get AI learning tips & updates.</p>
+      <div class="flex">
+        <input type="email" placeholder="Your email" class="w-full px-4 py-2 rounded-l-full bg-gray-800 text-sm focus:outline-none" />
+        <button class="bg-gradient-to-r from-purpleMid to-purpleDark px-5 rounded-r-full text-white hover:opacity-90 transition">Join</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-14 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+    © 2025 EduraAI. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+  }
+    function toggleHomeMobile() {
+    const dropdown = document.getElementById('homeDropdown');
+    const icon = document.getElementById('homeIcon');
+
+    dropdown.classList.toggle('hidden');
+    icon.classList.toggle('rotate-180');
+  }
+  AOS.init({
+  duration: 1000,
+  easing: 'ease-in-out',
+  once: true
+});
+</script>
+
+</body>
+</html>
